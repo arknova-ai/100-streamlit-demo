@@ -1,0 +1,38 @@
+git init
+git add .
+git commit -m "first commit"
+
+git remote remove origin
+
+git remote add origin https://github.com/charliewoo1216/kimbab-sllm.git
+git remote -v
+git branch -M main
+git push -u origin main
+
+
+###############3333
+
+
+git init
+git add .
+git commit -m "first commit"
+
+
+
+git remote add origin https://github.com/charliewoo1216/kimbab-gpt.git
+git remote -v
+git branch -M main
+git push -u origin main
+
+##############333
+
+git init
+git add .
+git commit -m "first commit"
+
+git remote remove origin
+
+git remote add origin https://github.com/charliewoo1216/kimbab-sllm.git
+git remote -v
+git branch -M main
+git push -u origin main
